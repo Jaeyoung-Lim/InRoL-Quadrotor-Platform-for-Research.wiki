@@ -1,3 +1,3 @@
 - [[Home]]
-** [[Bonjour]]
+  - [[Bonjour]]
 - [[ESC]]
