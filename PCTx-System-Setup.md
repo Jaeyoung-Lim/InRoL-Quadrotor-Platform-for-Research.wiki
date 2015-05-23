@@ -9,6 +9,9 @@ There are sample codes and applications on the Endurance RC website to test whet
   - No PPM input although using proper functioning application provided by Endurance RC
 This is due to the voltage level of the PPM input as JR/Futaba transmitter trainer port peak voltage is 1.5V(which is suspected that the PCTx will, too) compared to the Turnigy 9X which the trainer port is directly connected to the Atmega processor inside which has a 5V TTL voltage. 
 Sol) Currently work-in-process : Using a level shifter to shift the voltage level of the PPM signal
+Reference Links : 
+https://code.google.com/p/gruvin9x/wiki/PpmIn
+http://www.rcgroups.com/forums/showthread.php?t=1484749
 
 ### Setting up the Hardware
 An additional hardware was needed to resolve Issue01.
@@ -22,10 +25,6 @@ To interface via trainer mode, the transmitter should be configured as a trainer
 * If the trainer switch(Below Right) is toggled, you will see that the Trainer changes to ON from OFF
 * select the channels which will be controlled by the trainee(or PCTx)
 * Go to SETTINGS->DISPLAY and check if the trainer inputs are properly input into the Turnigy 9X
-
-Reference Links : 
-https://code.google.com/p/gruvin9x/wiki/PpmIn
-http://www.rcgroups.com/forums/showthread.php?t=1484749
 
 ### Informative References
 Arduino can be used as an alternative to PCTx. As Turnigy 9X is using a 5V PPM input for the trainer port, an Arduino can easily interface with Turnigy 9X using the trainer port. 
