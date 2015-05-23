@@ -1,11 +1,10 @@
-## Implementing PCTx
 PCTx bought from [endurance RC](http://www.endurance-rc.com/pctx.php) was bought to implement control telemetry using a ground station 
 
 PCTx will be connected to the ground station on one end and the [Turnigy 9X](http://hobbyking.com/hobbyking/store/__8992__Turnigy_9X_9Ch_Transmitter_w_Module_8ch_Receiver_Mode_2_v2_Firmware_.html) transmitter trainer port via a 3.5mm stereo Jack
 
 ### Setup Software
 There are sample codes and applications on the Endurance RC website to test whether the PCTx is working properly. 
-/// Issue 01 : PCTx PPM input was not going in to the trainer port of the Turnigy 9X.
+- Issue 01 : PCTx PPM input was not going in to the trainer port of the Turnigy 9X.
 a. Trainer mode was verified to function properly using two turnigy 9X
 b. No PPM input although using proper functioning application provided by Endurance RC
 This is due to the voltage level of the PPM input as JR/Futaba transmitter trainer port peak voltage is 1.5V(which is suspected that the PCTx will, too) compared to the Turnigy 9X which the trainer port is directly connected to the Atmega processor inside which has a 5V TTL voltage. 
