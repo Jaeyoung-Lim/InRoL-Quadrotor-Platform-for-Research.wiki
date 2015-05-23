@@ -15,13 +15,13 @@ An additional hardware was needed to resolve Issue01.
 
 ### Setup Turnigy 9X transmitter
 To interface via trainer mode, the transmitter should be configured as a trainer mode. A [video](https://www.youtube.com/watch?v=G_YuBu1E8iI) filmed by Dennis Baldwin shows how to setup two Turnigy 9X transmitters for trainer mode.
-1. Connect the trainer cable from PCTx (or from the trainee transmitter) and connect it to the transmitter
+* Connect the trainer cable from PCTx (or from the trainee transmitter) and connect it to the transmitter
 (incase connect another Turnigy 9X, the trainee transmitter should have the RF module disconnected)
-2. Turn on the Turnigy 9X
-3. Go to SETTINGS->TRAINER and change the INH to OFF
-4. If the trainer switch(Below Right) is toggled, you will see that the Trainer changes to ON from OFF
-5. select the channels which will be controlled by the trainee(or PCTx)
-6. Go to SETTINGS->DISPLAY and check if the trainer inputs are properly input into the Turnigy 9X
+* Turn on the Turnigy 9X
+* Go to SETTINGS->TRAINER and change the INH to OFF
+* If the trainer switch(Below Right) is toggled, you will see that the Trainer changes to ON from OFF
+* select the channels which will be controlled by the trainee(or PCTx)
+* Go to SETTINGS->DISPLAY and check if the trainer inputs are properly input into the Turnigy 9X
 
 Reference Links : 
 https://code.google.com/p/gruvin9x/wiki/PpmIn
